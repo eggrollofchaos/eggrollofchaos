@@ -16,4 +16,6 @@ AI/ML engineer and researcher (MS in Computer Science, Columbia University) focu
 
 ## Links
 
-[arXiv](https://arxiv.org/a/xin_w_1) · [ORCID](https://orcid.org/0009-0000-8393-8894) · [LinkedIn](https://www.linkedin.com/in/waximus/) · [Medium](https://ironheartinsensate.medium.com/)
+**Research:** [arXiv](https://arxiv.org/a/xin_w_1) · [Google Scholar](https://scholar.google.com/citations?user=MMR7k3YAAAAJ) · [Semantic Scholar](https://www.semanticscholar.org/author/Wei-Alexander-Xin/2375307404) · [ORCID](https://orcid.org/0009-0000-8393-8894) · [alphaXiv](https://www.alphaxiv.org/@wei-alexander-xin)
+
+**Writing & Profiles:** [LinkedIn](https://www.linkedin.com/in/waximus/) · [Medium](https://ironheartinsensate.medium.com/) · [LessWrong](https://www.lesswrong.com/users/wei-alexander-xin-alex)
